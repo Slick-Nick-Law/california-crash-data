@@ -27,8 +27,11 @@ keywords:
   - CCRS
 date-released: "2026-12-03"
 # doi above is the CONCEPT DOI — it always resolves to the newest version.
-# v1.1.1's version DOI is added here once Zenodo mints it. The v1.1.0 version DOI is 10.5281/zenodo.24145891; v1.0.0 is 10.5281/zenodo.22669154.
+# The v1.1.1 version DOI is 10.5281/zenodo.24797887; v1.1.0 is 10.5281/zenodo.24145891; v1.0.0 is 10.5281/zenodo.22669154.
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24797887
+    description: "Version DOI for v1.1.1"
   - type: doi
     value: 10.5281/zenodo.24145891
     description: "Version DOI for v1.1.0"
