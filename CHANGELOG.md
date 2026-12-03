@@ -5,7 +5,7 @@ v1.1.0 is current: a 4,272-row junction table generated 2026-09-02 and a
 174-row county table rebuilt from the 2026-11-10 CCRS retrieval. A version may
 rebuild one table and not the other -- check each file's own header.
 
-## Unreleased — 2026-12-03: the firm's name and address
+## 1.1.1 — 2026-12-03: the firm's name and address (rename only)
 
 The firm that compiles this dataset was renamed from Slick Nick Law to **The
 Accident Line**, and its site moved from slicknicklaw.com to

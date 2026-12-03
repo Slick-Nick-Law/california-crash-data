@@ -4,11 +4,11 @@
 # https://theaccidentline.com/california-crash-data/methodology/
 # Freeway and ramp pairings are excluded from this dataset by design.
 # Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribute "The Accident Line".
-# Dataset version 1.1.0. The most recent year is provisional.
+# Dataset version 1.1.1. The most recent year is provisional.
 # Junction rankings generated 2026-09-02 from the CCRS retrieval of that date.
 # A version may rebuild one table and not the other, so trust this date over the version number.
 # Cite the concept DOI: https://doi.org/10.5281/zenodo.22669152 - it always resolves to the newest version.
-# Version-specific: v1.1.0 is https://doi.org/10.5281/zenodo.24145891.
+# Version-specific: https://doi.org/10.5281/zenodo.24145891 pins v1.1.0, not this one. A DOI for 1.1.1 is minted by Zenodo on release.
 city,county,roads,crashes,killed,injured,latitude,longitude
 Fontana,San Bernardino,Sierra Av & Valley Bl,168,3,39,34.07035,-117.435687
 Fontana,San Bernardino,Sierra Av & Slover Av,121,0,35,34.063033,-117.435619
