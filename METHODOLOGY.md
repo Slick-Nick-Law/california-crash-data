@@ -1,7 +1,7 @@
 # Methodology
 
 The authoritative version of this document is published at
-<https://slicknicklaw.com/california-crash-data/methodology/>. This copy travels
+<https://theaccidentline.com/california-crash-data/methodology/>. This copy travels
 with the data so the dataset is self-describing; where the two differ, the
 published page is canonical.
 

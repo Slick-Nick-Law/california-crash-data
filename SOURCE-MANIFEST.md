@@ -45,7 +45,7 @@ read today; it is archived with the rest so the same snapshot stays complete.
 Total: 1,455,042,986 bytes.
 
 **The six 2023–2025 byte counts match those published on
-<https://slicknicklaw.com/california-crash-data/methodology/>.** The 2026 exports
+<https://theaccidentline.com/california-crash-data/methodology/>.** The 2026 exports
 have no published byte count to check against; their hashes were computed on
 2026-09-09 from the same retained copies. The SHA-256
 values were computed on 2026-09-09 from the retained local copies; they were not
