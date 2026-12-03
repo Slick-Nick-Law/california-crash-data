@@ -3,10 +3,10 @@
 #   https://data.ca.gov/dataset/ccrs — public domain.
 # County codes: California Secretary of State, California County Codes.
 # Compiled by The Accident Line, https://theaccidentline.com/california-crash-data/
-# Dataset version 1.1.0, CCRS exports retrieved 2026-11-10. The most recent year is provisional.
+# Dataset version 1.1.1, CCRS exports retrieved 2026-11-10. The most recent year is provisional.
 # Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribute "The Accident Line".
 # Cite the concept DOI: https://doi.org/10.5281/zenodo.22669152 - it always resolves to the newest version.
-# Version-specific: v1.1.0 is https://doi.org/10.5281/zenodo.24145891.
+# Version-specific: https://doi.org/10.5281/zenodo.24145891 pins v1.1.0, not this one. A DOI for 1.1.1 is minted by Zenodo on release.
 # Definitions and limitations: https://theaccidentline.com/california-crash-data/methodology/
 county_code,county,year,crashes,people_killed,people_injured,pedestrian_involved_crashes,bicycle_involved_crashes,motorcycle_involved_crashes
 19,"Los Angeles",2023,104253,844,58381,3729,1893,3005
