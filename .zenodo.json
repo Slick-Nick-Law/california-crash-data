@@ -4,8 +4,8 @@
   "description": "Surface-street road pairings across California ranked by crashes reported to the California Crash Reporting System (CCRS), and statewide crash totals by county and year, for 2023 to 2025. Compiled from public-domain CCRS exports published by the California Highway Patrol. No figure is modelled, estimated or imputed: every number is a count of rows or a sum of a column in the source files. Freeway and ramp pairings are excluded by design.",
   "creators": [
     {
-      "name": "Slick Nick Law",
-      "affiliation": "Slick Nick Law, San Francisco, California"
+      "name": "The Accident Line",
+      "affiliation": "The Accident Line, San Francisco, California"
     }
   ],
   "license": "cc-by-4.0",
@@ -22,7 +22,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://slicknicklaw.com/california-crash-data/",
+      "identifier": "https://theaccidentline.com/california-crash-data/",
       "relation": "isDocumentedBy",
       "scheme": "url"
     },

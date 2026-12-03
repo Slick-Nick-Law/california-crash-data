@@ -4,7 +4,9 @@ Two public-domain-derived tables compiled from the California Crash Reporting
 System (CCRS): surface-street junctions ranked by reported crashes, and
 statewide totals by county and year.
 
-Compiled and published by **Slick Nick Law**, San Francisco, California.
+Compiled and published by **The Accident Line**, San Francisco, California
+(formerly Slick Nick Law; the firm was renamed on 2026-12-03 and the data did
+not change).
 
 | File | Rows | Generated from | What it is |
 |---|---|---|---|
@@ -36,7 +38,7 @@ Cite the **concept DOI**. It always resolves to the newest version, which is
 what a citation should point at unless you specifically need the version you
 read.
 
-> Slick Nick Law (2026). *California crash data: surface-street junctions and county totals, 2023-2025*. Zenodo. https://doi.org/10.5281/zenodo.22669152
+> The Accident Line (2026). *California crash data: surface-street junctions and county totals, 2023-2025*. Zenodo. https://doi.org/10.5281/zenodo.22669152
 
 To pin the exact version you used:
 
@@ -56,7 +58,7 @@ Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 creativecommons.org.
 
 Attribution is required, and attribution is the point: this dataset exists to be
-republished with a link back. Credit *Slick Nick Law* and link to this
+republished with a link back. Credit *The Accident Line* and link to this
 repository or to the DOI once one exists.
 
 The underlying CCRS source data is public domain as published by the State of
@@ -79,7 +81,7 @@ citation should point at. Publication runs one way: generated there, released
 here. The site never reads from this repository.
 
 The human-facing pages built from the same data are at
-<https://slicknicklaw.com/california-crash-data/>.
+<https://theaccidentline.com/california-crash-data/>.
 
 ## Provenance of this copy
 

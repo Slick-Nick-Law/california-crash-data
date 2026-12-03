@@ -14,11 +14,11 @@ license: CC-BY-4.0
 url: "https://github.com/Slick-Nick-Law/california-crash-data"
 repository-code: "https://github.com/Slick-Nick-Law/california-crash-data"
 authors:
-  - name: "Slick Nick Law"
+  - name: "The Accident Line"
     city: "San Francisco"
     region: "California"
     country: "US"
-    website: "https://slicknicklaw.com"
+    website: "https://theaccidentline.com"
 keywords:
   - California
   - traffic collisions

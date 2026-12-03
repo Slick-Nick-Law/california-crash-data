@@ -5,6 +5,17 @@ v1.1.0 is current: a 4,272-row junction table generated 2026-09-02 and a
 174-row county table rebuilt from the 2026-11-10 CCRS retrieval. A version may
 rebuild one table and not the other -- check each file's own header.
 
+## Unreleased — 2026-12-03: the firm's name and address
+
+The firm that compiles this dataset was renamed from Slick Nick Law to **The
+Accident Line**, and its site moved from slicknicklaw.com to
+**theaccidentline.com**. This commit changes the name and the links in
+`README.md`, `CITATION.cff`, `.zenodo.json`, `METHODOLOGY.md`,
+`SOURCE-MANIFEST.md` and the CSV comment headers, which are copied byte for
+byte from the files the site serves. **No data row changed.** The licence is
+unchanged; attribute *The Accident Line*. Historical entries below keep the
+name they were written under.
+
 ## v1.1.0 — 2026-11-11
 
 **The county table is rebuilt from a newer CCRS retrieval. The junction table

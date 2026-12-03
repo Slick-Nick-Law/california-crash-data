@@ -1,9 +1,9 @@
 # California surface-street junctions, ranked by reported crashes, 2023–2024–2025.
 # Source: California Crash Reporting System (CCRS), California Highway Patrol.
 # Locations confirmed against a second independent source. Method and limitations:
-# https://slicknicklaw.com/california-crash-data/methodology/
+# https://theaccidentline.com/california-crash-data/methodology/
 # Freeway and ramp pairings are excluded from this dataset by design.
-# Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribute "Slick Nick Law".
+# Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribute "The Accident Line".
 # Dataset version 1.1.0. The most recent year is provisional.
 # Junction rankings generated 2026-09-02 from the CCRS retrieval of that date.
 # A version may rebuild one table and not the other, so trust this date over the version number.
