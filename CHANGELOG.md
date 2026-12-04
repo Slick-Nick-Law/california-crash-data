@@ -1,9 +1,86 @@
 # Changelog
 
 Versions follow the scheme recorded in the project's retrieval strategy.
-v1.1.0 is current: a 4,272-row junction table generated 2026-09-02 and a
-174-row county table rebuilt from the 2026-11-10 CCRS retrieval. A version may
-rebuild one table and not the other -- check each file's own header.
+v2.0.0 is current: a 4,417-row junction table generated 2026-12-04 and the
+174-row county table from v1.1.1, both from the 2026-11-10 CCRS retrieval. A
+version may rebuild one table and not the other -- check each file's own header.
+
+## 2.0.0 — 2026-12-04: the junction table, rebuilt
+
+**The junction table is rebuilt under the corrected freeway rule. Two things
+about it must be read before citing this version: the counts come from a newer
+export, and the new rows were confirmed under one rule that differs from how
+v1's rows were confirmed.** The county table is unchanged from v1.1.1: all 174
+rows are byte-for-byte identical, and only its header comments differ.
+
+### What changed
+
+`data/california-junctions.csv` has 4,417 rows (v1: 4,272).
+
+- **The corrected freeway rule.** A road name counts as a freeway only with a
+  route designator and a number, written either way, or an explicit freeway word
+  such as ramp or connector. A road named Highway or Hwy with no number is a
+  surface street. So Sierra Hwy, Pacific Coast Hwy, Imperial Hwy and Arrow Hwy
+  junctions can now be ranked. v1 was built with the earlier rule, which treated
+  them as freeways and missed "Interstate 5 Southbound" written out in full.
+- **The same cap.** The 50 pairings with the most crashes in each city, each with
+  at least 10 crashes.
+- **203 junctions in, 58 out.** 57 of the 58 were pushed below the 50-per-city
+  cap by highway-named arterials the corrected rule lets in. One, Oakland
+  7th St & Jackson St, left the new export's ranking on its own.
+- **4,214 junctions carry over from v1** on the locations v1 published.
+
+### Caveat 1: the counts come from the 2026-11-10 export
+
+v1's junction table was generated from the CCRS files retrieved on 2026-09-02.
+This version uses the files retrieved on **2026-11-10** (the same retrieval as the
+county table since v1.1.0; hashes in SOURCE-MANIFEST.md). The November files
+include reports filed late for 2023 to 2025.
+
+- **69 carried junctions re-count, all upward:** 53 by one crash, the largest by
+  eight. None went down.
+- The base grows: 756,479 crash rows in the covered cities (v1: 749,581), and
+  263,520 excluded as freeway or ramp (v1: 261,602).
+
+The State portal re-published the CCRS files again on 2026-12-04. That
+re-publish is **not** in this version.
+
+### Caveat 2: one rule for every new row, and v1's rows stand
+
+Every pairing not already published in v1 had to pass the same test: a US Census
+geocoder answer whose echoed address names the city and both roads, and the
+coordinate on the crash records themselves within 50 metres of the Census point.
+**Google's geocoder was not called.** A pairing whose crash records carry no
+coordinate has no second source and is not published.
+
+v1's published junctions stand as published, with v1's confirmations. v1 used
+Google's geocoder as a second source where the crash records had no coordinate,
+and as a tie-breaker when the crash records and Census disagreed. **1,061 rows
+in this version rest on a Google check made for v1.** No row added in this
+version does.
+
+1,618 pairings were checked under the one rule: the 209 newly eligible under the
+corrected rule, and 1,409 that v1's rule also selected but v1 did not publish.
+203 passed (12.5%). That rate is low by design: these are the pairings v1 could
+not confirm or never tried, checked without the third source that rescued some
+of them the first time. Rejections:
+
+| Reason | Pairings |
+|---|---|
+| No location returned by Census | 762 |
+| Echoed address did not name the city and both roads | 472 |
+| Census and the crash records more than 50 m apart | 98 |
+| No coordinate on the crash records | 83 |
+
+The echoed address is matched with a short table of abbreviated forms (Vista and
+Vis, Point and Pt, Mount and Mt, Fort and Ft, Camino and Cam, Calle and Cll),
+which recovered 97 pairings a letter-for-letter match would have rejected.
+
+Across all 5,832 pairings in this version's worklist, 4,417 are published
+(75.7%; v1: 4,272 of 5,692, 75.1%). Median agreement between the two sources is
+9 metres, and nine in ten are within 26 metres, the same as v1.
+
+v1 stays citable at its own DOI. Nothing in it was changed.
 
 ## 1.1.1 — 2026-12-03: the firm's name and address (rename only)
 
