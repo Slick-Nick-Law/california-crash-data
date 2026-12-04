@@ -5,19 +5,19 @@ System (CCRS): surface-street junctions ranked by reported crashes, and
 statewide totals by county and year.
 
 Compiled and published by **The Accident Line**, San Francisco, California
-(formerly Slick Nick Law; the firm was renamed on 2026-12-03 and the data did
-not change).
+(formerly Slick Nick Law; the firm was renamed on 2026-12-03).
 
 | File | Rows | Generated from | What it is |
 |---|---|---|---|
-| `data/california-junctions.csv` | 4,272 | CCRS retrieved 2026-09-02 | One row per road pairing, per city. Crashes, killed, injured, and a coordinate. |
+| `data/california-junctions.csv` | 4,417 | CCRS retrieved 2026-11-10 | One row per road pairing, per city. Crashes, killed, injured, and a coordinate. |
 | `data/california-crash-data.csv` | 174 | CCRS retrieved 2026-11-10 | One row per county per year. Crashes, killed, injured, and pedestrian, bicycle and motorcycle involvement. |
 
-**The two tables come from different retrievals, and the version number does
-not tell you which.** v1.1.0 rebuilt the county table and left the junction
-table alone — all 4,272 junction rows are byte-for-byte identical to v1.0.0.
-Each CSV carries its own generation date in its header; trust that over the
-version number. [CHANGELOG.md](CHANGELOG.md) has the figures that moved.
+**v2.0.0 rebuilds the junction table.** It uses the corrected freeway rule and
+the 2026-11-10 CCRS retrieval, and its new rows were confirmed under one rule
+with no Google geocoding. Read [CHANGELOG.md](CHANGELOG.md) before citing it: it
+gives the two caveats and every figure that moved. Both tables now come from the
+same retrieval. Each CSV carries its own dates in its header; trust those over
+the version number.
 
 Years covered: 2023, 2024 and 2025. Field-by-field definitions are in
 [DATA-DICTIONARY.md](DATA-DICTIONARY.md). How the tables were built, and what
@@ -42,7 +42,7 @@ read.
 
 To pin the exact version you used:
 
-> The Accident Line (2026). *California crash data: surface-street junctions and county totals, 2023-2025*, v1.1.1. Zenodo. https://doi.org/10.5281/zenodo.24797887
+> The Accident Line (2026). *California crash data: surface-street junctions and county totals, 2023-2025*, v2.0.0. Zenodo. https://doi.org/10.5281/zenodo.24840669
 
 | | DOI |
 |---|---|
@@ -50,6 +50,7 @@ To pin the exact version you used:
 | v1.0.0 | [10.5281/zenodo.22669154](https://doi.org/10.5281/zenodo.22669154) |
 | v1.1.0 | [10.5281/zenodo.24145891](https://doi.org/10.5281/zenodo.24145891) |
 | v1.1.1 (rename only; figures as v1.1.0) | [10.5281/zenodo.24797887](https://doi.org/10.5281/zenodo.24797887) |
+| v2.0.0 | [10.5281/zenodo.24840669](https://doi.org/10.5281/zenodo.24840669) |
 
 Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
@@ -87,7 +88,9 @@ The human-facing pages built from the same data are at
 ## Provenance of this copy
 
 `data/california-junctions.csv` was regenerated from its source before
-publication and is byte-identical to the copy the website serves.
+publication and is byte-identical to the copy the website serves. v2.0.0 was
+published through the Zenodo API as a new version of the v1.1.1 record, not from
+a GitHub release of this repository.
 
 `data/california-crash-data.csv` is the committed artifact, copied as-is. Its
 generator takes the raw multi-gigabyte CCRS exports as input, and those are

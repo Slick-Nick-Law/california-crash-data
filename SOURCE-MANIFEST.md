@@ -10,7 +10,7 @@ This file now covers **two** snapshots:
 | Snapshot | Builds | Section |
 |---|---|---|
 | **2026-09-02** | dataset v1.0.0 — the deposited, DOI-bearing version | below |
-| **2026-11-10** | dataset v1.1.0 — published on the website only | [The 2026-11-10 inputs](#the-2026-11-10-inputs-dataset-v110) |
+| **2026-11-10** | dataset v1.1.0 (county table) and v2.0.0 (both tables) | [The 2026-11-10 inputs](#the-2026-11-10-inputs-dataset-v110) |
 
 ## Why this file exists
 

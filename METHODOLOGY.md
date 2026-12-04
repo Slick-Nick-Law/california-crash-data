@@ -16,10 +16,12 @@ needs no account, no key and no form.
 - Licence: public domain, as published on data.ca.gov
 - Field definitions: CCRS Raw Data Export Layout, 9/27/2024, California Highway
   Patrol Information Technology Section
-- Retrieved: 2026-09-02
+- Retrieved: 2026-09-02 for v1.0.0; 2026-11-10 for the county table from v1.1.0
+  and for both tables from v2.0.0 (the November files and their hashes are in
+  SOURCE-MANIFEST.md)
 - Portal: <https://data.ca.gov/dataset/ccrs>
 
-Files used, as downloaded — byte counts, SHA-256 hashes and the portal
+The table below lists the 2026-09-02 files. Files used, as downloaded — byte counts, SHA-256 hashes and the portal
 resource URLs for all six are in [SOURCE-MANIFEST.md](SOURCE-MANIFEST.md),
 which also records the private R2 archive holding a copy of each:
 
@@ -83,6 +85,24 @@ This dataset cites them as lineage and as a better tool for a different job. It
 does not draw its numbers from them. Every figure here comes from the currently
 published CCRS files, so that anything in these tables can be reproduced from a
 download anyone can make without an account.
+
+## How the junction locations were confirmed (v2.0.0)
+
+The crash records name roads and a city, not a point. Each junction's location
+comes from the US Census geocoder and is published only if the address Census
+echoes back names the same city and both roads, and a second, independent source
+agrees within 50 metres. A location no second source confirms is dropped, never
+averaged.
+
+In v2.0.0, every pairing not already published in v1 was checked under one rule:
+the second source is the coordinate on the crash records themselves, and Google's
+geocoder was not called. Junctions carried over from v1 keep v1's confirmation,
+which used Google's geocoder where the crash records had no coordinate and as a
+tie-breaker. CHANGELOG.md has the counts.
+
+Freeway and ramp pairings are excluded. A road name counts as a freeway only with
+a route designator and a number, or an explicit freeway word such as ramp or
+connector. A road named Highway with no number is a surface street.
 
 ## How to read a ranking
 
