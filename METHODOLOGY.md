@@ -17,7 +17,7 @@ needs no account, no key and no form.
 - Field definitions: CCRS Raw Data Export Layout, 9/27/2024, California Highway
   Patrol Information Technology Section
 - Retrieved: 2026-09-02 for v1.0.0; 2026-11-10 for the county table from v1.1.0
-  and for both tables from v2.0.0 (the November files and their hashes are in
+  and for both tables from v2.0.0, including the three columns v2.1.0 adds (the November files and their hashes are in
   SOURCE-MANIFEST.md)
 - Portal: <https://data.ca.gov/dataset/ccrs>
 

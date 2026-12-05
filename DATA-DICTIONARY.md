@@ -16,6 +16,9 @@ One row per road pairing, per city.
 | `crashes` | integer | Count of CCRS crash records for the pairing. |
 | `killed` | integer | Sum of `NumberKilled` over those records. |
 | `injured` | integer | Sum of `NumberInjured` over those records. |
+| `pedestrian_crashes` | integer | Count of those records where `MotorVehicleInvolvedWith` is `B - Pedestrian`, the crash-level field on the CHP report. Added in v2.1.0. |
+| `bicycle_crashes` | integer | Count of those records where `MotorVehicleInvolvedWith` is `G - Bicycle`. Added in v2.1.0. |
+| `fatal_crashes` | integer | Count of those records where `NumberKilled` is greater than 0. It counts crashes, not people: `killed` counts people. Added in v2.1.0. |
 | `latitude` | decimal | Approximate coordinate for the junction. |
 | `longitude` | decimal | Approximate coordinate for the junction. |
 
