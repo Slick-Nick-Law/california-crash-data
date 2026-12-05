@@ -9,10 +9,12 @@ Compiled and published by **The Accident Line**, San Francisco, California
 
 | File | Rows | Generated from | What it is |
 |---|---|---|---|
-| `data/california-junctions.csv` | 4,417 | CCRS retrieved 2026-11-10 | One row per road pairing, per city. Crashes, killed, injured, and a coordinate. |
+| `data/california-junctions.csv` | 4,417 | CCRS retrieved 2026-11-10 | One row per road pairing, per city. Crashes, killed, injured, crashes involving a pedestrian or a bicycle, fatal crashes, and a coordinate. |
 | `data/california-crash-data.csv` | 174 | CCRS retrieved 2026-11-10 | One row per county per year. Crashes, killed, injured, and pedestrian, bicycle and motorcycle involvement. |
 
-**v2.0.0 rebuilds the junction table.** It uses the corrected freeway rule and
+**v2.1.0 adds three columns to the junction table:** `pedestrian_crashes`, `bicycle_crashes` and `fatal_crashes`. They are computed from the same archived 2026-11-10 CCRS files as v2.0.0, and no v2.0.0 figure changed: every row, and every value in the eight existing columns, is identical. The county table is byte-identical to v2.0.0.
+
+**v2.0.0 rebuilt the junction table.** It uses the corrected freeway rule and
 the 2026-11-10 CCRS retrieval, and its new rows were confirmed under one rule
 with no Google geocoding. Read [CHANGELOG.md](CHANGELOG.md) before citing it: it
 gives the two caveats and every figure that moved. Both tables now come from the
@@ -42,15 +44,16 @@ read.
 
 To pin the exact version you used:
 
-> The Accident Line (2026). *California crash data: surface-street junctions and county totals, 2023-2025*, v2.0.0. Zenodo. https://doi.org/10.5281/zenodo.24840669
+> The Accident Line (2026). *California crash data: surface-street junctions and county totals, 2023-2025*, v2.1.0. Zenodo. https://doi.org/10.5281/zenodo.24852827
 
 | | DOI |
 |---|---|
 | Concept — all versions, always the newest | [10.5281/zenodo.22669152](https://doi.org/10.5281/zenodo.22669152) |
 | v1.0.0 | [10.5281/zenodo.22669154](https://doi.org/10.5281/zenodo.22669154) |
 | v1.1.0 | [10.5281/zenodo.24145891](https://doi.org/10.5281/zenodo.24145891) |
-| v1.1.1 (rename only; figures as v1.1.0) | [10.5281/zenodo.24797887](https://doi.org/10.5281/zenodo.24797887) |
+| v1.1.1 | [10.5281/zenodo.24797887](https://doi.org/10.5281/zenodo.24797887) |
 | v2.0.0 | [10.5281/zenodo.24840669](https://doi.org/10.5281/zenodo.24840669) |
+| v2.1.0 | [10.5281/zenodo.24852827](https://doi.org/10.5281/zenodo.24852827) |
 
 Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
@@ -88,8 +91,8 @@ The human-facing pages built from the same data are at
 ## Provenance of this copy
 
 `data/california-junctions.csv` was regenerated from its source before
-publication and is byte-identical to the copy the website serves. v2.0.0 was
-published through the Zenodo API as a new version of the v1.1.1 record, not from
+publication and is byte-identical to the copy the website serves. v2.1.0 was
+published through the Zenodo API as a new version of the v2.0.0 record, as v2.0.0 was of v1.1.1, not from
 a GitHub release of this repository.
 
 `data/california-crash-data.csv` is the committed artifact, copied as-is. Its

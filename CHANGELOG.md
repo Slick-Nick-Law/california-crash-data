@@ -1,9 +1,33 @@
 # Changelog
 
 Versions follow the scheme recorded in the project's retrieval strategy.
-v2.0.0 is current: a 4,417-row junction table generated 2026-12-04 and the
-174-row county table from v1.1.1, both from the 2026-11-10 CCRS retrieval. A
-version may rebuild one table and not the other -- check each file's own header.
+v2.1.0 is current: v2.0.0's 4,417-row junction table with three columns added,
+and the 174-row county table from v2.0.0, both from the 2026-11-10 CCRS
+retrieval. A version may rebuild one table and not the other -- check each
+file's own header.
+
+## 2.1.0 — 2026-12-05: three columns added to the junction table
+
+**No figure published in v2.0.0 changed.** The same 4,417 rows, in the same
+order, carry identical values in all eight v2.0.0 columns. The county table is
+byte-identical to v2.0.0, header included.
+
+`data/california-junctions.csv` gains three columns, after `injured`:
+
+- `pedestrian_crashes`: crashes at the pairing where `MotorVehicleInvolvedWith`
+  is `B - Pedestrian`, the crash-level field on the CHP report.
+- `bicycle_crashes`: crashes where `MotorVehicleInvolvedWith` is `G - Bicycle`.
+- `fatal_crashes`: crashes where `NumberKilled` is greater than 0. It counts
+  crashes, not people; `killed` counts people.
+
+They were computed from the same 2026-11-10 CCRS crash files v2.0.0 was built
+from, restored from the private archive and checked against the SHA-256 hashes
+in SOURCE-MANIFEST.md. The generator refused to write unless, for every one of
+the 4,417 junctions, the crashes it matched and the people killed in them
+equalled the published `crashes` and `killed` exactly. All 4,417 did.
+
+2,290 junctions have at least one pedestrian-involved crash, 2,083 at least one
+bicycle-involved crash, and 475 at least one fatal crash.
 
 ## 2.0.0 — 2026-12-04: the junction table, rebuilt
 
