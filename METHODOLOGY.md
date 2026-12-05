@@ -73,13 +73,14 @@ Three names come up constantly in California crash data and they are not
 interchangeable.
 
 - **SWITRS** — the Statewide Integrated Traffic Records System, the long-running
-  CHP collision database. It closed to public access and CCRS replaced it.
+  CHP collision database. Since 2015 the CHP has submitted crashes
+  electronically through CCRS.
 - **SafeTREC** — the Safe Transportation Research and Education Center at
   UC Berkeley.
 - **TIMS** — the Transportation Injury Mapping System, built by SafeTREC on
-  SWITRS data. It geocodes collisions and offers free query and mapping tools,
-  and it is the better instrument if you want to *map* crashes rather than
-  *count* them.
+  SWITRS records. It geocodes collisions and offers free query and mapping
+  tools, and it is a good tool if you want to *map* crashes rather than *count*
+  them.
 
 This dataset cites them as lineage and as a better tool for a different job. It
 does not draw its numbers from them. Every figure here comes from the currently
@@ -88,8 +89,8 @@ download anyone can make without an account.
 
 ## How the junction locations were confirmed (v2.0.0)
 
-The crash records name roads and a city, not a point. Each junction's location
-comes from the US Census geocoder and is published only if the address Census
+The crash records carry the officer's coordinates, but those can be wrong.
+Each junction's location comes from the US Census geocoder and is published only if the address Census
 echoes back names the same city and both roads, and a second, independent source
 agrees within 50 metres. A location no second source confirms is dropped, never
 averaged.
@@ -111,10 +112,12 @@ ones. Exposure is not in this data: there is no traffic volume, no pedestrian
 count, no signal inventory. A junction that carries more people will tend to
 record more crashes.
 
-Counts of this size are also noisier than they look. A junction whose true rate
-is ten crashes a year will record somewhere between roughly four and sixteen in
-a given two-year window without anything changing on the ground. A difference of
-two or three crashes between neighbouring rows is not a difference.
+Counts of this size are also noisier than they look. A crash count at one
+junction is a count of rare events, and such counts vary from one period to the
+next without anything changing on the ground: a junction that records ten
+crashes could as easily have recorded anywhere from roughly four to sixteen. A
+difference of two or three crashes between neighbouring rows is not a
+difference.
 
 ## Sources
 
