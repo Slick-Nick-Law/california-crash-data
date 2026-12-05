@@ -1,10 +1,36 @@
 # Changelog
 
 Versions follow the scheme recorded in the project's retrieval strategy.
-v2.1.0 is current: v2.0.0's 4,417-row junction table with three columns added,
-and the 174-row county table from v2.0.0, both from the 2026-11-10 CCRS
+v2.1.1 is current: v2.1.0's tables with corrected wording and no data
+change. The 4,417-row junction table is as v2.1.0 built it, and the 174-row
+county table as v2.0.0 built it, both from the 2026-11-10 CCRS
 retrieval. A version may rebuild one table and not the other -- check each
 file's own header.
+
+## 2.1.1 — 2026-12-05: wording corrections, no data change
+
+**No figure changed.** Every row of both tables is identical to v2.1.0. This
+release corrects wording only, taken from the website's methodology page, which
+METHODOLOGY.md names as canonical:
+
+- **SWITRS.** It said SWITRS "closed to public access and CCRS replaced it".
+  It now says that since 2015 the CHP has submitted crashes electronically
+  through CCRS, and that TIMS is built on SWITRS records.
+- **Junction locations.** It said the crash records name roads and a city,
+  "not a point". The records do carry the officer's coordinates; they can be
+  wrong, which is why each location is geocoded and confirmed by a second
+  source. The sentence now says so.
+- **Count noise.** It spoke of "a given two-year window", but the tables cover
+  three years. It now describes the spread of a count from one period to the
+  next.
+- **Junction CSV header.** It said the three v2.1.0 columns cover "complete
+  years only", next to "The most recent year is provisional". They cover
+  2023–2025 together, the last year provisional, and the header now says that.
+  The header also names v2.1.1.
+
+The county CSV is byte-identical to v2.1.0, header included. Its header still
+says "Dataset version 2.0.0": each file names the version that last built that
+table, and the county table was last built in v2.0.0.
 
 ## 2.1.0 — 2026-12-05: three columns added to the junction table
 
